@@ -1,0 +1,96 @@
+header {
+  min-height: 100vh;
+  background-image: url(https://media.about.nike.com/image-downloads/cf68f541-fc92-4373-91cb-086ae0fe2f88/002-nike-logos-swoosh-white.jpg);
+  background-size: 100%;
+  background-repeat: no-repeat;
+
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+a {
+  font-weight: 800;
+  color: white;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 46.5%;
+
+}
+
+.icon {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.icon i {
+  font-size: 20px;
+  cursor: pointer;
+  color: white;
+}
+
+
+.MainImg {
+  width: 1200px;
+  margin-left: 400px;
+}
+
+.miniimg {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 30px;
+  height: 10px;
+}
+
+.miniimg img {
+
+  border-radius: 20px;
+  cursor: pointer;
+  background: #6d6a6a;
+
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  font-size: 50px;
+  font-weight: 600;
+  padding: 20px;
+  color: white;
+  background: transparent;
+
+}
+
+span {
+  position: relative;
+  bottom: 5px;
+  font-size: 30px;
+  color: white;
+
+}
+
+.plus {
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+h2 {
+  color: white;
+  font-weight: 100;
+  font-size: 50px;
+}
